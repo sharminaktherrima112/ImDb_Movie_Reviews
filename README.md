@@ -3,7 +3,7 @@
 This project performs sentiment analysis on the IMDb movie reviews dataset (50,000 labeled reviews) to classify opinions as positive or negative. A Logistic Regression model with TF-IDF features is trained after merging, cleaning, and preprocessing the data, achieving high accuracy for sentiment prediction.
 
 ## Workflow
-The workflow consists of four main stages:
+The workflow consists of three main stages:
 
 ### 1. Data Preparation
 - Loaded `train_data.csv` and `test_data.csv` from Google Drive.
